@@ -1,6 +1,23 @@
-# Pangolin Traffic Viewer
+<p align="center">
+  <img src="docs/logo.svg" width="64" height="64" alt="" />
+</p>
+
+<h1 align="center">Pangolin Traffic Viewer</h1>
 
 See who is reaching your [Pangolin](https://pangolin.net) resources, and from where. The app pulls traffic logs from Pangolin Cloud (or a self-hosted Integration API) and plots them on a 3D globe: arcs from origin to site, countries shaded by traffic, and origin dots, with light and dark themes. You can search, filter and group the traffic, and set alerts on location, time, IP and volume.
+
+<p align="center">
+  <img src="docs/screenshots/overview.png" alt="Traffic on the globe, grouped by origin country" />
+</p>
+
+| | |
+|---|---|
+| ![The globe in the light theme](docs/screenshots/overview-light.png) | ![Traffic filtered to one origin country](docs/screenshots/filtered.png) |
+| **Light theme.** The same view, with arcs, shaded countries and the timeline. | **Filters.** Narrow to an origin, site, resource or verdict; the globe, timeline and table follow. |
+| ![Alert rules and fired alerts](docs/screenshots/alerts.png) | <img src="docs/screenshots/phone.png" alt="The globe on a phone" width="260" /> |
+| **Alerts.** Rules for watched countries, after-hours access and repeated denials, with what fired. | **Phone.** The whole app works on a phone. |
+
+The screenshots use demo mode (`DEMO=1`), which makes up the traffic.
 
 ## Deploy with Docker
 

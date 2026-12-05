@@ -4,7 +4,7 @@
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
-/* The ·modern palette (pg·modern, octo·modern, debrief, Orbital) in orange: primary hue 48. Orange sits
+/* The ·modern palette (Lanthorn, octo·modern, debrief, Orbital) in orange: primary hue 48. Orange sits
    between the family's amber warning and red danger, so --warning moves to yellow (hue 90) to stay clear.
    Traffic data has its own pair, --allowed (orange) and --denied (magenta-red): orange beside the UI red
    fails colour-vision checks, while orange beside hue ~0 passes them in both themes. */
